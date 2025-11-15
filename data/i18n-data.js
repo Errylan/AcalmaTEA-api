@@ -913,6 +913,11 @@ export const resources = {
       'cha_f_20_step2': "Suggest: 'I think we're not managing to understand each other. Can we ask [neutral person - manager, teacher, mutual friend] to help us talk?'",
       'cha_f_20_step3': "This shows maturity in wanting to solve the problem.",
       'cha_f_20_extra': "The mediator doesn't 'pick a side'; they help communication.",
+      'social_basic': 'Basic Social Interaction',
+      'social_communication': 'Verbal and Non-Verbal Communication',
+      'social_understanding': 'Understanding Others',
+      'social_group': 'Group Skills',
+      'social_conflict': 'Conflict Resolution',
       // --- NOVAS: Autorregulação (Itens 1-20) ---
       'reg_01_title': "Square Breathing",
       'reg_01_desc': "Helps focus and calm the nervous system.",
@@ -2304,6 +2309,11 @@ export const resources = {
       'cha_f_20_step2': "Sugira: 'Acho que não estamos conseguindo nos entender. Podemos pedir para [pessoa neutra - gerente, professor, amigo em comum] nos ajudar a conversar?'",
       'cha_f_20_step3': "Isso mostra maturidade em querer resolver o problema.",
       'cha_f_20_extra': "O mediador não 'escolhe um lado', ele ajuda a comunicação.",
+      'social_basic': 'Interação Social Básica',
+      'social_communication': 'Comunicação Verbal e Não Verbal',
+      'social_understanding': 'Entendendo os Outros',
+      'social_group': 'Habilidades em Grupo',
+      'social_conflict': 'Resolução de Conflitos',
       // --- NOVAS: Autorregulação (Itens 1-20) ---
       'reg_01_title': "Respiração Quadrada",
       'reg_01_desc': "Ajuda a focar e acalmar o sistema nervoso.",
@@ -2778,7 +2788,7 @@ export const resources = {
       'reg_71_step2': "2. Feche os olhos e apenas ouça. Tente não 'nomear' os sons, apenas ouvi-los.",
       'reg_71_step3': "3. Tente identificar o som mais distante que consegue ouvir.",
       'reg_71_step4': "4. Agora, identifique o som mais próximo (talvez sua própria respiração).",
-      
+
     }
   },
   es: {
@@ -3720,6 +3730,11 @@ export const resources = {
       'cha_f_20_step2': "Sugiere: 'Creo que no estamos logrando entendernos. ¿Podemos pedirle a [persona neutral - gerente, profesor, amigo en común] que nos ayude a hablar?'",
       'cha_f_20_step3': "Esto demuestra madurez en querer resolver el problema.",
       'cha_f_20_extra': "El mediador no 'elige un bando', ayuda a la comunicación.",
+      'social_basic': 'Interacción Social Básica',
+      'social_communication': 'Comunicación Verbal y No Verbal',
+      'social_understanding': 'Entendiendo a los Demás',
+      'social_group': 'Habilidades de Grupo',
+      'social_conflict': 'Resolución de Conflictos',
       // --- NOVAS: Autorregulação (Itens 1-20) ---
       'reg_01_title': "Respiración Cuadrada",
       'reg_01_desc': "Ayuda a enfocar y calmar el sistema nervioso.",

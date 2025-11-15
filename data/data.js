@@ -195,6 +195,7 @@ const challenges = {
     { titleKey: "cha_f_19_title", objKey: "cha_f_19_obj", stepKeys: ["cha_f_19_step1", "cha_f_19_step2", "cha_f_19_step3", "cha_f_19_step4"], extraKey: "cha_f_19_extra" },
     { titleKey: "cha_f_20_title", objKey: "cha_f_20_obj", stepKeys: ["cha_f_20_step1", "cha_f_20_step2", "cha_f_20_step3"], extraKey: "cha_f_20_extra" }
   ],
+
 };
  
 
