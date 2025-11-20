@@ -280,9 +280,182 @@ const regulations = [
 
 ];
 
+const moods = [
+  { key: 'happy', emoji: '😊', titleKey: 'mood_happy' },
+  { key: 'calm', emoji: '😌', titleKey: 'mood_calm' },
+  { key: 'anxious', emoji: '😬', titleKey: 'mood_anxious' },
+  { key: 'sad', emoji: '😟', titleKey: 'mood_sad' },
+  { key: 'angry', emoji: '😠', titleKey: 'mood_angry' },
+  { key: 'love', emoji: '😍', titleKey: 'mood_love' },
+];
+
+const tips = [
+  // Home
+  { id: 'tip_h_1', screen: 'Home', textKey: 'poti_tip_home_welcome' },
+  { id: 'tip_h_2', screen: 'Home', textKey: 'poti_tip_home_mood' },
+  { id: 'tip_h_3', screen: 'Home', textKey: 'poti_tip_home_motivation' },
+
+  // Expressions (Expressões)
+  { id: 'tip_e_1', screen: 'Expressions', textKey: 'poti_tip_exp_learn' },
+  { id: 'tip_e_2', screen: 'Expressions', textKey: 'poti_tip_exp_search' },
+
+  // Comfort (Conforto)
+  { id: 'tip_c_1', screen: 'Comfort', textKey: 'poti_tip_comfort_breathe' },
+  { id: 'tip_c_2', screen: 'Comfort', textKey: 'poti_tip_comfort_bible' },
+
+  // SocialSkills (Habilidades Sociais)
+  { id: 'tip_s_1', screen: 'SocialSkills', textKey: 'poti_tip_social_practice' },
+  { id: 'tip_s_2', screen: 'SocialSkills', textKey: 'poti_tip_social_brave' },
+
+  // Regulation (Autorregulação)
+  { id: 'tip_r_1', screen: 'Regulation', textKey: 'poti_tip_reg_calm' },
+  { id: 'tip_r_2', screen: 'Regulation', textKey: 'poti_tip_reg_repeat' },
+
+  // MoodDiary (Diário de Humor)
+  { id: 'tip_m_1', screen: 'MoodDiary', textKey: 'poti_tip_mood_honest' },
+  { id: 'tip_m_2', screen: 'MoodDiary', textKey: 'poti_tip_mood_track' },
+
+  // Rewards (Loja)
+  { id: 'tip_rw_1', screen: 'Rewards', textKey: 'poti_tip_rewards_save' },
+  { id: 'tip_rw_2', screen: 'Rewards', textKey: 'poti_tip_rewards_style' },
+
+  // Settings (Configurações)
+  { id: 'tip_st_1', screen: 'Settings', textKey: 'poti_tip_settings_theme' },
+];
+
+const onboarding = [
+  { 
+    id: '1', 
+    imageKey: 'img_logo',
+    imageUrl: 'https://acalmatea-api.vercel.app/logo.png', 
+    titleKey: 'onboarding_title_1', 
+    descKey: 'onboarding_desc_1' 
+  },
+  { 
+    id: '2', 
+    imageKey: 'img_expressions', 
+    imageUrl: 'https://acalmatea-api.vercel.app/Expressions.jpg',
+    titleKey: 'onboarding_title_2', 
+    descKey: 'onboarding_desc_2' 
+  },
+  { 
+    id: '3', 
+    imageKey: 'img_comfort',
+    imageUrl: 'https://acalmatea-api.vercel.app/confort.jpg',
+    titleKey: 'onboarding_title_3', 
+    descKey: 'onboarding_desc_3' 
+  },
+  { 
+    id: '4', 
+    imageKey: 'img_challenges',
+    imageUrl: 'https://acalmatea-api.vercel.app/challenges.jpg', 
+    titleKey: 'onboarding_title_4', 
+    descKey: 'onboarding_desc_4' 
+  },
+  { 
+    id: '5', 
+    imageKey: 'img_regulation', 
+    imageUrl: 'https://acalmatea-api.vercel.app/regulation.jpg',
+    titleKey: 'onboarding_title_5', 
+    descKey: 'onboarding_desc_5' 
+  },
+  { 
+    id: '6', 
+    imageKey: 'img_rewards',
+    imageUrl: 'https://acalmatea-api.vercel.app/rewards.jpg', 
+    titleKey: 'onboarding_title_6', 
+    descKey: 'onboarding_desc_6' 
+  },
+  { 
+    id: '7', 
+    imageKey: 'img_mood', 
+    imageUrl: 'https://acalmatea-api.vercel.app/mood.jpg',
+    titleKey: 'onboarding_title_7', 
+    descKey: 'onboarding_desc_7' 
+  },
+  { 
+    id: '8', 
+    imageKey: 'img_settings',
+    imageUrl: 'https://acalmatea-api.vercel.app/settings.jpg', 
+    titleKey: 'onboarding_title_8', 
+    descKey: 'onboarding_desc_8' 
+  },
+  { 
+    id: '9', 
+    imageKey: 'img_avatar',
+    imageUrl: 'https://acalmatea-api.vercel.app/avatar.jpg',
+    titleKey: 'onboarding_title_9', 
+    descKey: 'onboarding_desc_9' 
+  },
+  { 
+    id: '10', 
+    imageKey: 'img_home', 
+    imageUrl: 'https://acalmatea-api.vercel.app/Homescreen.jpg',
+    titleKey: 'onboarding_title_10', 
+    descKey: 'onboarding_desc_10' 
+  },
+];
+
+const specialDates = [
+  // JANEIRO
+  { date: '01-01', textKey: 'event_new_year' },
+
+  // FEVEREIRO
+
+  // MARÇO
+  { date: '03-08', textKey: 'event_womens_day' }, 
+  { date: '03-21', textKey: 'event_down_syndrome' },
+
+  // ABRIL
+  { date: '04-02', textKey: 'event_autism_day' }, // Mundial Autismo
+  { date: '04-07', textKey: 'event_health_day' },
+  { date: '04-03', textKey: 'event_good_friday' }, // Sexta-feira Santa (2026)
+  { date: '04-05', textKey: 'event_easter' },      // Páscoa (2026)
+  { date: '04-21', textKey: 'holiday_tiradentes', onlyLang: 'pt' },
+
+  // MAIO
+  { date: '05-01', textKey: 'holiday_labor_day', onlyLang: 'pt' },
+  { date: '05-10', textKey: 'event_mom_day', onlyLang: 'pt' },
+
+  // JUNHO
+  { date: '06-12', textKey: 'holiday_valentines_br', onlyLang: 'pt' },
+  { date: '06-18', textKey: 'event_autistic_pride' }, // Orgulho Autista
+
+  // JULHO
+  
+
+  // AGOSTO
+
+
+  // SETEMBRO
+  { date: '09-07', textKey: 'holiday_independence', onlyLang: 'pt' },
+  { date: '09-21', textKey: 'event_disability_struggle_br', onlyLang: 'pt' }, // Luta Pessoa Deficiência (BR)
+
+  // OUTUBRO
+  { date: '10-10', textKey: 'event_mental_health' },
+  { date: '10-12', textKey: 'holiday_children_lady', onlyLang: 'pt' },
+
+  // NOVEMBRO
+  { date: '11-02', textKey: 'holiday_souls', onlyLang: 'pt' },
+  { date: '11-15', textKey: 'holiday_republic', onlyLang: 'pt' },
+  { date: '11-20', textKey: 'holiday_black_consciousness', onlyLang: 'pt' },
+  { date: '11-21', textKey: 'msg_manual_happiness' }, // Sua Data Manual
+
+  // DEZEMBRO
+  { date: '12-03', textKey: 'event_disability_day_intl' }, // Dia Internacional Deficiência
+  { date: '12-24', textKey: 'event_christmas_eve' },
+  { date: '12-25', textKey: 'event_christmas' },
+  { date: '12-31', textKey: 'event_new_year_eve' },
+];
+
+
 
 export const mockExpressions = expressions;
 export const mockMotivation = motivation;
 export const mockBible = bible;
 export const mockChallenges = challenges;
 export const mockRegulations = regulations;
+export const mockMoods = moods;
+export const mockTips = tips;
+export const mockOnboarding = onboarding;
+export const mockSpecialDates = specialDates;

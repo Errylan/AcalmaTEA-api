@@ -1392,6 +1392,89 @@ export const resources = {
       'reg_71_step2': "2. Close your eyes and just listen. Try not to 'name' the sounds, just hear them.",
       'reg_71_step3': "3. Try to identify the farthest sound you can hear.",
       'reg_71_step4': "4. Now, identify the closest sound (perhaps your own breathing).",
+      "mood_happy": "Happy",
+      "mood_calm": "Calm",
+      "mood_anxious": "Anxious",
+      "mood_sad": "Sad",
+      "mood_angry": "Angry",
+      "mood_love": "In Love",
+      // --- POTI TIPS (English) ---
+      'poti_tip_home_welcome': "Hello! So good to see you here.",
+      'poti_tip_home_mood': "Have you logged how you feel today?",
+      'poti_tip_home_motivation': "One step at a time. You're doing great!",
+
+      'poti_tip_exp_learn': "Learning idioms helps to understand others better.",
+      'poti_tip_exp_search': "Use the search bar to find specific expressions.",
+
+      'poti_tip_comfort_breathe': "If you need to, take a moment to breathe here.",
+      'poti_tip_comfort_bible': "You can switch between quotes and verses.",
+
+      'poti_tip_social_practice': "Small daily challenges make a big difference.",
+      'poti_tip_social_brave': "Don't be afraid to try. Practice makes perfect.",
+
+      'poti_tip_reg_calm': "These exercises are great for moments of anxiety.",
+      'poti_tip_reg_repeat': "Repeat the exercises as many times as you need.",
+
+      'poti_tip_mood_honest': "There are no wrong feelings. Be honest with yourself.",
+      'poti_tip_mood_track': "Viewing your history helps understand your patterns.",
+
+      'poti_tip_rewards_save': "Earn XP by completing challenges to buy items!",
+      'poti_tip_rewards_style': "You can customize my look however you like.",
+
+      'poti_tip_settings_theme': "You can switch to Dark Mode here if you prefer.",
+      'onboarding_title_1': 'Welcome to AcalmaTEA!',
+      'onboarding_desc_1': 'An app made by autistic people, for autistic people. Focusing on young and adult neurodivergent individuals, it offers support during crises, from shutdowns (introspective crises) to meltdowns (explosive crises). Let\'s get to know the tools that can help.',
+      'onboarding_title_2': 'Understand Expressions',
+      'onboarding_desc_2': 'Find a list of popular sayings and slang to help make communication clearer.',
+      'onboarding_title_3': 'Find Your Comfort',
+      'onboarding_desc_3': 'In moments of distress, access motivational or biblical messages to find your peace.',
+      'onboarding_title_4': 'Practice Social Skills',
+      'onboarding_desc_4': 'Explore practical, step-by-step challenges to develop your social interactions and earn XP points to redeem rewards.',
+      'onboarding_title_5': 'Self-Regulation Tools',
+      'onboarding_desc_5': 'Feeling overwhelmed? Use sensory and breathing exercises to find your balance.',
+      'onboarding_title_6': 'Rewards',
+      'onboarding_desc_6': 'Earn XP points by completing challenges and use them to unlock fun visuals for Poti, your virtual assistant.',
+      'onboarding_title_7': 'Mood Diary',
+      'onboarding_desc_7': 'Record your mood daily and track your well-being over time.',
+      'onboarding_title_8': 'Personalize your App',
+      'onboarding_desc_8': 'Choose between light and dark themes and select your preferred language for a personalized experience.',
+      'onboarding_title_9': 'Meet Poti, your Assistant',
+      'onboarding_desc_9': 'I am Poti! I will ll appear on each screen to give tips on how to use the app.',
+      'onboarding_title_10': 'Ready to Start?',
+      'onboarding_desc_10': 'Your journey of self-care and growth begins now. We are with you!',
+      // --- GLOBAL ---
+
+      'event_new_year': "🎆 Happy New Year! A fresh start full of hope.",
+
+      'event_womens_day': "🌹 International Women's Day. Celebrate your strength.",
+
+      'event_down_syndrome': "💛 International Down Syndrome Day. Diversity is beautiful.",
+
+      'event_autism_day': "💙 April 2nd: World Autism Awareness Day. The world needs your unique way.",
+
+      'event_health_day': "🏥 World Health Day. Taking care of yourself is the priority.",
+
+      'event_good_friday': "✝️ Good Friday. A day of reflection and renewal.",
+
+      'event_easter': "🐰 Happy Easter! May it be a day of rebirth and joy.",
+
+      'event_autistic_pride': "♾️ June 18th: Autism Pride Day. Be proud of your neurodiversity!",
+      'event_mental_health': "🧠 World Mental Health Day. Your mind matters.",
+      'event_disability_day_intl': "🌍 December 3rd: International Day of Persons with Disabilities.",
+      'event_christmas_eve': "🎄 Christmas Eve. Peace and warmth.",
+      'event_christmas': "🎁 Merry Christmas! May comfort be present in your day.",
+
+      'event_new_year_eve': "✨ The year ends. Celebrate your victories!",
+
+      // --- NATIONAL (EN only) ---
+      'holiday_thanksgiving': "🦃 Happy Thanksgiving! A time to be grateful and share joy with loved ones.",
+
+      // --- MANUALS ---
+
+      'msg_manual_happiness': "Happiness is not something ready-made. It comes from your own actions. - Dalai Lama",
+
+
+
 
 
     }
@@ -2788,6 +2871,84 @@ export const resources = {
       'reg_71_step2': "2. Feche os olhos e apenas ouça. Tente não 'nomear' os sons, apenas ouvi-los.",
       'reg_71_step3': "3. Tente identificar o som mais distante que consegue ouvir.",
       'reg_71_step4': "4. Agora, identifique o som mais próximo (talvez sua própria respiração).",
+      "mood_happy": "Feliz",
+      "mood_calm": "Calmo",
+      "mood_anxious": "Ansioso",
+      "mood_sad": "Triste",
+      "mood_angry": "Irritado",
+      "mood_love": "Apaixonado",
+      'poti_tip_home_welcome': "Olá! Que bom ver você aqui.",
+      'poti_tip_home_mood': "Você já registrou como está se sentindo hoje?",
+      'poti_tip_home_motivation': "Um passo de cada vez. Você está indo bem!",
+
+      'poti_tip_exp_learn': "Aprender expressões ajuda a entender melhor os outros.",
+      'poti_tip_exp_search': "Use a busca para encontrar expressões específicas.",
+
+      'poti_tip_comfort_breathe': "Se precisar, reserve um momento para respirar aqui.",
+      'poti_tip_comfort_bible': "Você pode alternar entre frases e versículos.",
+
+      'poti_tip_social_practice': "Pequenos desafios diários fazem uma grande diferença.",
+      'poti_tip_social_brave': "Não tenha medo de tentar. A prática leva à perfeição.",
+
+      'poti_tip_reg_calm': "Esses exercícios são ótimos para momentos de ansiedade.",
+      'poti_tip_reg_repeat': "Repita os exercícios quantas vezes precisar.",
+
+      'poti_tip_mood_honest': "Não há sentimentos errados. Seja honesto consigo mesmo.",
+      'poti_tip_mood_track': "Ver o histórico ajuda a entender seus padrões.",
+
+      'poti_tip_rewards_save': "Junte XP completando desafios para comprar itens!",
+      'poti_tip_rewards_style': "Você pode personalizar meu visual como quiser.",
+
+      'poti_tip_settings_theme': "Você pode mudar para o Modo Escuro aqui se preferir.",
+      'onboarding_title_1': 'Bem-vindo(a) ao AcalmaTEA!',
+      'onboarding_desc_1': 'Um app feito por autistas, para autistas. Com foco no público neurodivergente jovem e adulto, ele oferece auxílio em crises. Desde shutdowns (Crises introspectivas) até meltdowns (Crises Explosivas) . Vamos conhecer as ferramentas que podem ajudar.',
+      'onboarding_title_2': 'Entenda Expressões',
+      'onboarding_desc_2': 'Encontre uma lista de ditados populares e gírias para ajudar a tornar a comunicação mais clara.',
+      'onboarding_title_3': 'Encontre seu Conforto',
+      'onboarding_desc_3': 'Em momentos de angústia, acesse mensagens motivacionais ou bíblicas para encontrar sua paz.',
+      'onboarding_title_4': 'Pratique Habilidades Sociais',
+      'onboarding_desc_4': 'Explore desafios práticos com passo a passo para desenvolver suas interações sociais e ganhe pontos XP para  resgatar recompensas.',
+      'onboarding_title_5': 'Ferramentas de Autorregulação',
+      'onboarding_desc_5': 'Sentindo-se sobrecarregado? Use exercícios sensoriais e de respiração para encontrar seu equilíbrio.',
+      'onboarding_title_6': 'Recompensas',
+      'onboarding_desc_6': 'Ganhe pontos XP ao completar desafios e use-os para desbloquear visuais divertidos para o Poti, seu assistente virtual.',
+      'onboarding_title_7': 'Diário de Humor',
+      'onboarding_desc_7': 'Registre seu humor diariamente e acompanhe seu bem-estar ao longo do tempo.',
+      'onboarding_title_8': 'Personalize seu App',
+      'onboarding_desc_8': 'Altere o tema (Escuro/Claro) e o idioma do aplicativo para que ele fique com a sua cara.',
+      'onboarding_title_9': 'Conheça o Poti, seu Assistente',
+      'onboarding_desc_9': 'Eu sou o Poti! Vou aparecer em cada tela para dar dicas de como usar o app.',
+      'onboarding_title_10': 'Pronto(a) para Começar?',
+      'onboarding_desc_10': 'Sua jornada de autocuidado e crescimento começa agora. Estamos com você!',
+      // --- GLOBAIS ---
+      'event_new_year': "🎆 Feliz Ano Novo! Um recomeço cheio de esperança.",
+      'event_womens_day': "🌹 Dia Internacional da Mulher. Celebra a tua força.",
+      'event_down_syndrome': "💛 Dia Internacional da Síndrome de Down. A diversidade é bela.",
+      'event_autism_day': "💙 2 de Abril: Dia Mundial de Conscientização do Autismo. O mundo precisa do teu jeito único.",
+      'event_health_day': "🏥 Dia Mundial da Saúde. Cuidar de ti é a prioridade.",
+      'event_good_friday': "✝️ Sexta-feira Santa. Um dia de reflexão e renovação.",
+      'event_easter': "🐰 Feliz Páscoa! Que seja um dia de renascimento e alegria.",
+      'event_autistic_pride': "♾️ 18 de Junho: Dia do Orgulho Autista. Orgulha-te da tua neurodiversidade!",
+      'event_mental_health': "🧠 Dia Mundial da Saúde Mental. A tua mente importa.",
+      'event_disability_day_intl': "🌍 3 de Dezembro: Dia Internacional das Pessoas com Deficiência.",
+      'event_christmas_eve': "🎄 Véspera de Natal. Paz e aconchego.",
+      'event_christmas': "🎁 Feliz Natal! Que o conforto esteja presente no teu dia.",
+      'event_new_year_eve': "✨ O ano termina. Celebra as tuas vitórias!",
+
+      // --- NACIONAIS (Só PT) ---
+      'holiday_tiradentes': "🇧🇷 Dia de Tiradentes. Um dia de história.",
+      'holiday_labor_day': "🛠️ Dia do Trabalhador. Bom descanso!",
+      'holiday_valentines_br': "❤️ Feliz Dia dos Namorados!",
+      'event_father_day': "👔 Feliz Dia dos Pais!",
+      'event_mom_day': "🌷 Feliz Dia das Mães!",
+      'holiday_independence': "🇧🇷 7 de Setembro. Independência do Brasil.",
+      'event_disability_struggle_br': "🇧🇷 Dia Nacional de Luta da Pessoa com Deficiência. Por um mundo inclusivo.",
+      'holiday_children_lady': "🧸 Feliz Dia das Crianças! Mantém a alegria viva.",
+      'holiday_souls': "🤍 Dia de Finados. Memória e carinho.",
+      'holiday_republic': "🇧🇷 Proclamação da República.",
+      'holiday_black_consciousness': "✊🏿 Dia da Consciência Negra. Respeito e história.",
+      // --- MANUAIS ---
+      'msg_manual_happiness': "A felicidade não é algo pronto. Ela vem das suas próprias ações. - Dalai Lama",
 
     }
   },
@@ -4209,6 +4370,87 @@ export const resources = {
       'reg_71_step2': "2. Cierra los ojos y simplemente escucha. Intenta no 'nombrar' los sonidos, solo oírlos.",
       'reg_71_step3': "3. Intenta identificar el sonido más lejano que puedes oír.",
       'reg_71_step4': "4. Ahora, identifica el sonido más cercano (quizás tu propia respiración).",
+      "mood_happy": "Feliz",
+      "mood_calm": "Calmado",
+      "mood_anxious": "Ansioso",
+      "mood_sad": "Triste",
+      "mood_angry": "Enojado",
+      "mood_love": "Enamorado",
+      // --- CONSEJOS DE POTI (Español) ---
+      'poti_tip_home_welcome': "¡Hola! Qué bueno verte por aquí.",
+      'poti_tip_home_mood': "¿Ya registraste cómo te sientes hoy?",
+      'poti_tip_home_motivation': "Un paso a la vez. ¡Lo estás haciendo bien!",
+
+      'poti_tip_exp_learn': "Aprender expresiones ayuda a entender mejor a los demás.",
+      'poti_tip_exp_search': "Usa la búsqueda para encontrar expresiones específicas.",
+
+      'poti_tip_comfort_breathe': "Si lo necesitas, tómate un momento para respirar aquí.",
+      'poti_tip_comfort_bible': "Puedes alternar entre frases y versículos.",
+
+      'poti_tip_social_practice': "Los pequeños desafíos diarios marcan una gran diferencia.",
+      'poti_tip_social_brave': "No tengas miedo de intentar. La práctica hace al maestro.",
+
+      'poti_tip_reg_calm': "Estos ejercicios son geniales para momentos de ansiedad.",
+      'poti_tip_reg_repeat': "Repite los ejercicios tantas veces como necesites.",
+
+      'poti_tip_mood_honest': "No hay sentimientos incorrectos. Sé honesto contigo mismo.",
+      'poti_tip_mood_track': "Ver el historial ayuda a entender tus patrones.",
+
+      'poti_tip_rewards_save': "¡Gana XP completando desafíos para comprar artículos!",
+      'poti_tip_rewards_style': "Puedes personalizar mi apariencia como quieras.",
+
+      'poti_tip_settings_theme': "Puedes cambiar al Modo Oscuro aquí si lo prefieres.",
+      'onboarding_title_1': '¡Bienvenido(a) a AcalmaTEA!',
+      'onboarding_desc_1': 'Una aplicación creada por personas autistas, para personas autistas. Centrada en jóvenes y adultos neurodivergentes, ofrece apoyo durante las crisis, desde shutdowns (crisis introspectivas) hasta meltdowns (crisis explosivas). Conozcamos las herramientas que pueden ayudarte.',
+      'onboarding_title_2': 'Entiende Expresiones',
+      'onboarding_desc_2': 'Encuentra una lista de dichos populares y jergas para ayudar a que la comunicación sea más clara.',
+      'onboarding_title_3': 'Encuentra tu Calma',
+      'onboarding_desc_3': 'En momentos de angustia, accede a mensajes motivacionales o bíblicos para encontrar tu paz.',
+      'onboarding_title_4': 'Practica Habilidades Sociales',
+      'onboarding_desc_4': 'Explora desafíos prácticos paso a paso para desarrollar tus interacciones sociales y gana puntos XP para canjear recompensas.',
+      'onboarding_title_5': 'Herramientas de Autorregulación',
+      'onboarding_desc_5': '¿Te sientes abrumado? Usa ejercicios sensoriales y de respiración para encontrar tu equilibrio.',
+      'onboarding_title_6': 'Recompensas',
+      'onboarding_desc_6': 'Gana puntos XP completando desafíos y úsalos para desbloquear divertidos efectos visuales para Poti, tu asistente virtual.',
+      'onboarding_title_7': 'Diario de estado de ánimo',
+      'onboarding_desc_7': 'Registra tu estado de ánimo a diario y realiza un seguimiento de tu bienestar a lo largo del tiempo.',
+      'onboarding_title_8': 'Personaliza tu app',
+      'onboarding_desc_8': 'Cambia el tema (oscuro/claro) y el idioma de la app para adaptarla a tus necesidades.',
+      'onboarding_title_9': 'Conoce a Poti, tu asistente',
+      'onboarding_desc_9': '¡Soy Poti! Apareceré en cada pantalla para darte consejos sobre cómo usar la app.',
+      'onboarding_title_10': '¿Listo para empezar?',
+      'onboarding_desc_10': 'Tu camino de autocuidado y crecimiento comienza ahora. ¡Estamos contigo!',
+      // --- GLOBAL ---
+
+      'event_new_year': "🎆 ¡Feliz Año Nuevo! Un nuevo comienzo lleno de esperanza.",
+
+      'event_womens_day': "🌹 Día Internacional de la Mujer. Celebra tu fortaleza.",
+
+      'event_down_syndrome': "💛 Día Internacional del Síndrome de Down. La diversidad es hermosa.",
+
+      'event_autism_day': "💙 2 de abril: Día Mundial de Concienciación sobre el Autismo. El mundo necesita tu perspectiva única.",
+
+      'event_health_day': "🏥 Día Mundial de la Salud. Cuidarte es la prioridad.",
+
+      'event_good_friday': "✝️ Viernes Santo. Un día de reflexión y renovación.",
+
+      'event_easter': "🐰 ¡Felices Pascuas! Que sean un día de renacimiento y alegría.",
+
+      'event_autistic_pride': "♾️ Junio 18: Día del Orgullo Autista. ¡Siéntete orgulloso/a de tu neurodiversidad!",
+
+      'event_mental_health': "🧠 Día Mundial de la Salud Mental. Tu mente importa.",
+
+      'event_disability_day_intl': "🌍 3 de diciembre: Día Internacional de las Personas con Discapacidad.",
+
+      'event_christmas_eve': "🎄 Nochebuena. Paz y calidez.",
+
+      'event_christmas': "🎁 ¡Feliz Navidad! Que la paz y la felicidad te acompañen hoy.",
+
+      'event_new_year_eve': "✨ Se acaba el año. ¡Celebra tus logros!",
+
+      // --- MANUALES ---
+
+      'msg_manual_happiness': "La felicidad no es algo que se encuentra ya hecho. Surge de tus propias acciones. - Dalai Lama.",
 
     }
   },
