@@ -440,6 +440,9 @@ const specialDates = [
   { date: '11-15', textKey: 'holiday_republic', onlyLang: 'pt' },
   { date: '11-20', textKey: 'holiday_black_consciousness', onlyLang: 'pt' },
   { date: '11-21', textKey: 'msg_manual_happiness' }, // Sua Data Manual
+  { date: '11-27', textKey: 'holiday_thanksgiving', onlyLang: 'en' },
+
+
 
   // DEZEMBRO
   { date: '12-03', textKey: 'event_disability_day_intl' }, // Dia Internacional Deficiência
