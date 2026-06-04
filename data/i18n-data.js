@@ -2495,7 +2495,7 @@ export const resources = {
       'reg_14_step4': "4. (Alternativa) Use um colete de peso se disponível.",
       'reg_15_title': "Sentar nas Mãos",
       'reg_15_desc': "Forma discreta de obter pressão profunda.",
-      'reg_11_step1': "1. Sente-se em uma cadeira com os pés no chão.",
+      'reg_15_step1': "1. Sente-se em uma cadeira com os pés no chão.",
       'reg_15_step2': "2. Coloque as palmas das mãos sob as coxas.",
       'reg_15_step3': "3. Pressione as coxas para baixo contra as mãos.",
       'reg_15_step4': "4. Sinta a pressão profunda nas palmas das mãos.",
